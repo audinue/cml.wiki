@@ -1,3 +1,5 @@
+All component name should start with an upper case letter.
+
 ## Default Component
 ```html
 <!-- hello.cml -->
