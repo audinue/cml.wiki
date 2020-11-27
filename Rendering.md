@@ -40,6 +40,7 @@ Syntax: `if="expression"`
 <script>
   let number = 1
 </script>
+
 <p if="number % 2 === 0">Even</p>
 <p if="number % 2 === 1">Odd</p>
 ```
