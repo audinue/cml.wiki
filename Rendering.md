@@ -48,19 +48,6 @@
 <p if="number % 2 === 1">Odd</p>
 ```
 
-## If Tag
-```html
-<script>
-  let number = 1
-</script>
-<if query="number % 2 === 0">
-  <p>Even</p>
-</if>
-<if query="number % 2 === 0">
-  <p>Odd</p>
-</if>
-```
-
 ## Each
 Syntax: `each="value[, key] in expression"`
 ```html
@@ -72,16 +59,6 @@ Syntax: `each="value[, key] in expression"`
     {{number}}
   </li>
 </li>
-```
-
-## Each Tag
-```html
-<script>
-  let numbers = [1, 2, 3]
-</script>
-<each query="number in numbers">
-  <p>{{number}}</p>
-</each>
 ```
 
 ## Component
