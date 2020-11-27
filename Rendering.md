@@ -1,5 +1,3 @@
-# Rendering
-
 ## Child Substitution
 ```html
 <script>
