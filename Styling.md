@@ -14,6 +14,7 @@
     to { opacity: 1 }
   }
 </style>
+
 <p class="red">Hello world!</p>
 <p class="{{classes.green}}" style="animation: {{animations.fadeIn}} 1s">Hello world!</p>
 ```
@@ -36,6 +37,7 @@
     text-align: center;
   }
 </style>
+
 <p class="message">Hello world!</p>
 ```
 
@@ -49,6 +51,7 @@
     color: green;
   }
 </style>
+
 <Red>Hello world!</Red>
 <Green>Hello world!</Green>
 ```
@@ -70,5 +73,6 @@ All classes, animations and components in `module` scoped style will be exported
 <script>
   import { classes } from './red.cml'
 </script>
+
 <p class="{{classes.red}}">Hello world!</p>
 ```
