@@ -1,0 +1,54 @@
+## Classes and Animations Object
+
+```html
+<style>
+  .red {
+    color: red;
+    animation: fadeIn 1s;
+  }
+  .green {
+    color: green;
+  }
+  @keyframes fadeIn {
+    from { opacity: 0 }
+    to { opacity: 1 }
+  }
+</style>
+<p class="red">Hello world!</p>
+<p class="{{classes.green}}" style="animation: {{animations.fadeIn}} 1s">Hello world!</p>
+```
+
+## CSS Declaration Expansion
+```css
+/* red.css */
+.red {
+  color: red;
+}
+```
+```html
+<style>
+  .bold {
+    font-weight: bold;
+  }
+  .message {
+    expand: bold;
+    expand: red from 'red.css';
+    text-align: center;
+  }
+</style>
+<p class="message">Hello world!</p>
+```
+
+## Style as Components
+```html
+<style>
+  .Red {
+    color: red;
+  }
+  p.Green { /* use <p> instead of <div> */
+    color: green;
+  }
+</style>
+<Red>Hello world!</Red>
+<Green>Hello world!</Green>
+```
