@@ -1,6 +1,6 @@
 # Rendering
 
-## Child Subtitution
+## Child Substitution
 ```html
 <script>
   let name = 'John'
@@ -8,7 +8,7 @@
 <p>Hello {{name}}!</p>
 ```
 
-## Attribute Subtitution
+## Attribute Substitution
 ```html
 <script>
   let color = 'red'
@@ -16,7 +16,7 @@
 <p style="color: {{color}}">Hello world!</p>
 ```
 
-## Boolean Attribute Subtitution
+## Boolean Attribute Substitution
 ```html
 <script>
   let checked = true
@@ -32,8 +32,7 @@
 ## Listener Reference
 ```html
 <script>
-  function showMessage (event) {
-    console.assert(this.localName === 'button')
+  function showMessage () {
     alert('Hello world!')
   }
 </script>
@@ -63,9 +62,7 @@
 ```
 
 ## Each
-
 Syntax: `each="value[, key] in expression"`
-
 ```html
 <script>
   let numbers = [1, 2, 3]
