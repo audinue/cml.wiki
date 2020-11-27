@@ -3,6 +3,7 @@
 <script>
   let name = 'John'
 </script>
+
 <p>Hello {{name}}!</p>
 ```
 
@@ -11,6 +12,7 @@
 <script>
   let color = 'red'
 </script>
+
 <p style="color: {{color}}">Hello world!</p>
 ```
 
@@ -19,6 +21,7 @@
 <script>
   let checked = true
 </script>
+
 <input type="checkbox" checked="{{checked}}"/>
 ```
 
@@ -34,6 +37,7 @@
     alert('Hello world!')
   }
 </script>
+
 <button onclick="showMessage"></button>
 ```
 
@@ -52,6 +56,7 @@ Syntax: `each="value[, key] in expression"`
 <script>
   let numbers = [1, 2, 3]
 </script>
+
 <ul>
   <li each="number in numbers">
     {{number}}
