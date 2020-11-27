@@ -57,9 +57,6 @@
 ```
 
 ## Scope
-The default scope is `create`.
-All classes, animations and components in `module` scoped style will be exported.
-
 ```html
 <!-- red.cml -->
 <style scope="module">
