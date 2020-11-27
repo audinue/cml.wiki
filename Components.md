@@ -5,7 +5,7 @@ Hello world!
 ```
 ```html
 <!-- app.cml -->
-<script>
+<script scope="module">
   import Hello from './hello.cml'
 </script>
 
@@ -54,7 +54,7 @@ Hello world!
 ```
 ```html
 <!-- app.cml -->
-<script>
+<script scope="module">
   import { Hello } from './hello.cml'
 </script>
 
