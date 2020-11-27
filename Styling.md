@@ -67,7 +67,7 @@
 ```
 ```html
 <!-- app.cml -->
-<script>
+<script scope="module">
   import { classes } from './red.cml'
 </script>
 
