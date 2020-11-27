@@ -1,3 +1,7 @@
+## Substitution
+
+Syntax: `{{expression}}`
+
 ## Child Substitution
 ```html
 <script>
@@ -42,6 +46,9 @@
 ```
 
 ## If
+
+Syntax: `if="expression"`
+
 ```html
 <script>
   let number = 1
