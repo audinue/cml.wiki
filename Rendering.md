@@ -34,21 +34,8 @@ Syntax: `{{expression}}`
 <button onclick="alert('Hello world!')">Click Here</button>
 ```
 
-## Listener Reference
-```html
-<script>
-  function showMessage () {
-    alert('Hello world!')
-  }
-</script>
-
-<button onclick="showMessage"></button>
-```
-
 ## If
-
 Syntax: `if="expression"`
-
 ```html
 <script>
   let number = 1
