@@ -41,7 +41,7 @@
 
 ## Style as Components
 ```html
-<style>
+<style as="components">
   .Red {
     color: red;
   }
