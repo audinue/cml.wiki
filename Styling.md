@@ -32,7 +32,7 @@
   }
   .message {
     expand: bold;
-    expand: red from 'red.css';
+    expand: red from './red.css';
     text-align: center;
   }
 </style>
@@ -51,4 +51,24 @@
 </style>
 <Red>Hello world!</Red>
 <Green>Hello world!</Green>
+```
+
+## Scope
+The default scope is `create`.
+All classes, animations and components in `module` scoped style will be exported.
+
+```html
+<!-- red.cml -->
+<style scope="module">
+  .red {
+    color: red;
+  }
+</style>
+```
+```html
+<!-- app.cml -->
+<script>
+  import { classes } from './red.cml'
+</script>
+<p class="{{classes.red}}">Hello world!</p>
 ```
