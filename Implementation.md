@@ -1,7 +1,7 @@
 ## Modules
 
 - CommonJS bundler
-- ES module loader
-- CSS loader
-- CML loader
+- ES module transformer
+- CSS transformer
+- CML transformer
 - Virtual DOM runtime
